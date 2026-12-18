@@ -11,6 +11,10 @@
 - **Cost.** Where does documentation or review time exceed the likely benefit? What smaller practice would work?
 - **Self-application.** Which sentence in this repository claims more than its evidence establishes?
 
+## Challenge the formalization
+
+The [Lean results](docs/STATUS.md) concern fixed deterministic representations, not every transformation discussed in the prose. Can you find a consequential interpretation the mathematical model fails to preserve? Would a different model give a different answer? Distinguish defects in our translation, defects in the argument, and a false conclusion under the stated assumptions. You do not need to write Lean to challenge the translation.
+
 ## A possible evaluation, not a result
 
 Compare the method with ordinary domain review on a mixture of sound and flawed cases. Include errors of scope, broken implementation boundaries, shared sources, corrections and plausible but mistaken objections. Before seeing outcomes, agree on the case selection, time budget, severity criteria, acceptable trade-offs and dispute process.

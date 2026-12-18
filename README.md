@@ -38,6 +38,14 @@ Try to make the third sentence concrete. If you succeed, you have located a gap 
 
 Different fields require different warrants. A proof is not an experiment; an experiment is not authorization; an authorization is not evidence that an action succeeded.
 
+## A small part you can run
+
+Is a pass/fail summary enough to audit a failed check? We used a verified finite checker on **its own reports**. The summary preserves the status but loses the information needed to identify the failure witness. The same distinction separates what a certificate warrants from what is actually in the sample.
+
+[Run the Lean demo and inspect the limits](docs/STATUS.md) · [Original seven obligations](docs/FORMALIZATION.md) · [Formal library](Correspondence/)
+
+Only the narrow mathematical claims are machine-checked. The discipline as a whole is not self-certifying. You do not need Lean to use or criticize it.
+
 ## How to use this repository
 
 - **Reviewers:** start with a failure someone cannot afford. Reconstruct the obligation before adopting the author’s checklist.
