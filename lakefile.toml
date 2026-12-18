@@ -1,0 +1,10 @@
+name = "correspondence"
+version = "0.1.0"
+defaultTargets = ["Correspondence", "demo"]
+
+[[lean_lib]]
+name = "Correspondence"
+
+[[lean_exe]]
+name = "demo"
+root = "Main"
