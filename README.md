@@ -55,3 +55,9 @@ Only the narrow mathematical claims are machine-checked. The discipline as a who
 The proposal draws on established practices in requirements traceability, verification and validation, assurance cases, source criticism, reproducible research and provenance. [Background and limits](BACKGROUND.md) explains what we are and are not claiming as a contribution.
 
 > Never let the authority of the machinery exceed the authority of the evidence.
+
+## License
+
+The written discipline, documentation, review templates and prose examples are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Software, including Lean source, code snippets and build configuration, is licensed under [Apache 2.0](LICENSES/Apache-2.0.txt). These licenses apply to the respective materials, not as a choice between licenses. Third-party material retains its own terms.
+
+Suggested attribution: *Correspondence*, Donald Thompson and contributors, with a link to the version used. Identify any adaptations.
